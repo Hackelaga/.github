@@ -1,0 +1,30 @@
+name: Collective Brain Shard
+description: Share a verified prompt, workflow, benchmark, Lean proof, or failure postmortem (Principle 9).
+title: "[SHARD] "
+labels: ["shard-drop"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Shard Type
+      options:
+        - Shipped win / pattern
+        - Failed experiment / dead end (Principle 9)
+        - Benchmark / evaluation
+        - Security / formal proof
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Concise Summary (<= 140 Words)
+      description: What did you try, what happened, and what should other builders copy or avoid?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproducible Evidence or Links
+      description: Include commands, metrics, PR links, or secret-scrubbed Markdown. Never paste tokens or private data.
+    validations:
+      required: true

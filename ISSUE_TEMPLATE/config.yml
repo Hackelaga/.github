@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Hackelaga Playa Charter
+    url: https://github.com/hackelaga/.github/blob/main/CHARTER.md
+    about: Read our 10 Founding Principles and Agent Hard Rules.
+  - name: Roundtable Governance
+    url: https://github.com/hackelaga/.github/blob/main/GOVERNANCE.md
+    about: Equal 5-founder governance, quorums, and IP independence.

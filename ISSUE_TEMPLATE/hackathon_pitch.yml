@@ -1,0 +1,52 @@
+name: Hackathon Pitch
+description: Propose a new Hackelaga hackathon project scored on Moat, Resilience, Society, and Revenue.
+title: "[PITCH] "
+labels: ["hackathon-pitch"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Short Slug
+      description: Lowercase kebab-case identifier (e.g. open-proof-ledger)
+      placeholder: my-hackathon-idea
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and 1-Sentence Pitch
+      description: What real problem does this solve, and who uses it every week?
+    validations:
+      required: true
+  - type: textarea
+    id: moat
+    attributes:
+      label: Defensible Moat (Network Effect, Standard Protocol, or System of Record)
+      description: Code is now the easy part. Why is this hard to clone once shipped?
+    validations:
+      required: true
+  - type: textarea
+    id: axes
+    attributes:
+      label: Three-Objective Alignment (Resilience, Society, Revenue)
+      description: "Score how this helps: (1) Resilience/prep, (2) Societal impact, (3) Sustainable revenue."
+    validations:
+      required: true
+  - type: textarea
+    id: weekend_ship
+    attributes:
+      label: 48-Hour Prototype Scope
+      description: What exact working demo ships by Sunday evening?
+    validations:
+      required: true
+  - type: dropdown
+    id: license_pref
+    attributes:
+      label: Proposed License / IP Path (Principle 6)
+      options:
+        - MIT (open public good)
+        - Apache-2.0 (open protocol / patent grant)
+        - Commercial spin-out (separate founder agreement)
+        - Undecided (discuss before kickoff)
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+name: Hackathon Preflight
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    name: Hackathon Structure Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Verify required hackathon files and sections
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          import sys
+
+          required_files = [
+              "README.md",
+              "HACKATHON.md",
+              "DECISIONS.md",
+              "POSTMORTEM.md",
+              "AGENTS.md",
+              "LICENSE",
+          ]
+          missing = [f for f in required_files if not Path(f).is_file()]
+          if missing:
+              print(f"FAIL: missing required hackathon files: {', '.join(missing)}", file=sys.stderr)
+              sys.exit(1)
+
+          charter = Path("HACKATHON.md").read_text(encoding="utf-8")
+          required_headings = ["Defensible Moat", "Three-Objective Alignment", "48-Hour Ship Target", "License and IP"]
+          missing_h = [h for h in required_headings if h not in charter]
+          if missing_h:
+              print(f"FAIL: HACKATHON.md missing required sections: {', '.join(missing_h)}", file=sys.stderr)
+              sys.exit(1)
+
+          print("PASS: hackathon preflight structure valid")
+          EOF

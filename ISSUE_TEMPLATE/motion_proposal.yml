@@ -1,0 +1,36 @@
+name: Governance Motion
+description: Propose a Charter amendment, operational rule change, or new hackathon edition for Roundtable vote.
+title: "[MOTION] "
+labels: ["governance"]
+body:
+  - type: textarea
+    id: bluf
+    attributes:
+      label: Bottom Line Up Front (Max 3 Sentences)
+      description: State the exact change and why it matters.
+    validations:
+      required: true
+  - type: dropdown
+    id: quorum
+    attributes:
+      label: Required Quorum Tier
+      options:
+        - Operational / Hackathon Edition (3 of 5 founders)
+        - Core Charter / Governance Amendment (4 of 5 founders)
+        - Founding Unanimous Ratification (5 of 5 founders)
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Exact Decision Requested
+      description: Write a clear Approve / Approve with edits / Reject question for the 48-hour written vote.
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback Plan
+      description: How do we revert cleanly if this does not work?
+    validations:
+      required: true
