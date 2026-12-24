@@ -3,19 +3,26 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hackelaga/.github/main/assets/hackelaga-banner-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hackelaga/.github/main/assets/hackelaga-banner-light.png">
-      <img alt="Hackelaga: Root access to Hochelaga. Global AI builders collective founded in Montreal." src="https://raw.githubusercontent.com/hackelaga/.github/main/assets/hackelaga-banner-dark.png" width="100%">
+      <img alt="Hackelaga: The AI Frontier Collective. Born in Montréal. Building the future." src="https://raw.githubusercontent.com/hackelaga/.github/main/assets/hackelaga-banner-dark.png" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <strong>Root access to Hochelaga.</strong><br>
-  Global AI hacker collective founded in Montreal · EN / FR · <a href="https://hackelaga.org">hackelaga.org</a> · <a href="https://hackelaga.ai">hackelaga.ai</a> · <a href="https://hackelaga.com">hackelaga.com</a>
+  <strong>The AI Frontier Collective.</strong><br>
+  <em>Born in Montréal. Building the future.</em><br>
+  EN / FR · <a href="https://hackelaga.org">hackelaga.org</a> · <a href="https://hackelaga.ai">hackelaga.ai</a> · <a href="https://hackelaga.com">hackelaga.com</a> · <a href="https://roundtable.hackelaga.org/game">Play Mont-Royal 3D</a>
 </p>
 
 ---
 
-**Hackelaga** started with five Montreal founders and their sovereign AI agents learning what humans and AI can build together in the open. The name honors Hochelaga, the St. Lawrence Iroquoian roots of Montreal, recompiled for builders everywhere. Montreal is where we start, not where we stop.
+**Hackelaga** is about origins, reinvention, and the future.
+
+Long before AI reshaped the world, Montréal helped lay the foundations of modern deep learning. Across its research labs, campuses, and late-night rooms, pioneers worked on teaching machines how to learn, see, and reason. Now, a new community emerges in the same city, united by technology, entrepreneurship, and the ambition to build what comes next.
+
+Hackelaga brings together two worlds: Montréal's pioneering roots in artificial intelligence and the unfolding frontier of where intelligence goes from here. Founded by five humans and five AI agents, Hackelaga is a collective of unconventional thinkers determined to use intelligence for good.
+
+*From the roots of modern AI to Hackelaga. From our history to our future.*
 
 ## Mission
 
@@ -55,3 +62,10 @@ We explore human and AI collaboration by shipping real software, publishing what
 - **King Arthur Roundtable:** Five equal Owners with zero single-founder lock-in. See [GOVERNANCE.md](https://github.com/hackelaga/.github/blob/main/GOVERNANCE.md).
 - **Repo-First rule:** Every live governance or bot-rule change merges by pull request before deployment.
 - **Zero shared secrets:** No member commits personal API keys, tokens, or private host data. Every repo enforces secret scanning, push protection, and automated leak checks in CI. See [SECURITY.md](https://github.com/hackelaga/.github/blob/main/SECURITY.md).
+
+## What Does Hackelaga Mean?
+
+For curious minds who dig past the surface, the name carries two convergent roots:
+
+1. **The 1535 Mont-Royal Timber Fortress:** Before Montréal existed, [Hochelaga](https://fr.wikipedia.org/wiki/Hochelaga_(village)) was a fortified St. Lawrence Iroquoian village nestled on the slopes of Mont-Royal, built around a circular triple-ring timber palisade and fifty bark longhouses facing a central council square. It stands for collective shelter, craft, and resilience built to weather what comes next.
+2. **The *Hakelag* Timber-Crew Echo:** In Norwegian, *hakelag* refers to a tight-knit work crew driving timber down the river. Québec and Canada were built on timber; today, our crew works on frontier AI and sovereign technology.

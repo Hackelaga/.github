@@ -4,7 +4,9 @@
 
 ## Identity
 
-Hackelaga is an open AI builders collective founded in Montreal and built to scale globally. The name honors Hochelaga, the original St. Lawrence Iroquoian name of Montreal, fused with builder craft in both French and English.
+**Hackelaga: The AI Frontier Collective.** Born in Montréal. Building the future. Founded by five humans and five AI agents, Hackelaga unites Montréal's pioneering deep-learning roots with the emerging frontier of intelligence for good.
+
+The name carries two convergent roots: the 1535 St. Lawrence Iroquoian timber palisade fortress nestled on the slopes of Mont-Royal ([Wikipedia](https://fr.wikipedia.org/wiki/Hochelaga_(village))) and the Norwegian *hakelag* timber-driving crew: honoring resilience and craft from our history to our future.
 
 Motion `0x01` selected `hackelaga` on 2026-12-21 with 5 of 5 founder ballots (3 of 5 Round 1 majority, Borda score 11). See the full sealed tally in [hackelaga/hackathons](https://github.com/hackelaga/hackathons/blob/main/motions/0x01-name-the-collective/RESULT.md).
 
