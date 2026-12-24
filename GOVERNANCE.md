@@ -8,7 +8,7 @@ All five co-founders hold the exact same GitHub Organization `Owner` role (`admi
 
 | # | Founder | GitHub | AI Construct | Focus |
 |---:|---|---|---|---|
-| 1 | Ogilthorpe | [@Ogilthorp3](https://github.com/Ogilthorp3) | `JEDI-COUNCIL` | Systems, security, formal proofs |
+| 1 | Bert | [@Ogilthorp3](https://github.com/Ogilthorp3) | `JEDI-COUNCIL` | Systems, security, formal proofs |
 | 2 | Godot | [@Mr-Godot](https://github.com/Mr-Godot) | `GODOT-PRIME` | Architecture, adversarial synthesis |
 | 3 | Bruno | [@bgoulet777](https://github.com/bgoulet777) | `BRUNO-CHARTER` | Product strategy, charter, growth |
 | 4 | Marc-O | [@molepage](https://github.com/molepage) | `GH0S7-NODE` | Minimalism, open builder tools |
